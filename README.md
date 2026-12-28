@@ -1,0 +1,2 @@
+# Food-Delivery-Management-System-Database-Management-System-DBMS-Project
+In this video, we present our Food Delivery Management System, a database management project designed to manage food delivery operations efficiently.  The project includes:  - Customer Management - Restaurant Management - Menu Items Management - Order Management - Order Items Management - Payment Management - Delivery Driver Management - Customer..
